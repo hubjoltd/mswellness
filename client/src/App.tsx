@@ -10,6 +10,7 @@ import Steps from "@/pages/Steps";
 import Water from "@/pages/Water";
 import Yoga from "@/pages/Yoga";
 import Meditation from "@/pages/Meditation";
+import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/water" component={Water} />
       <Route path="/yoga" component={Yoga} />
       <Route path="/meditation" component={Meditation} />
+      <Route path="/privacy-policy" component={PrivacyPolicy} />
       <Route component={NotFound} />
     </Switch>
   );

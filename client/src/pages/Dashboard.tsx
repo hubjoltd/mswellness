@@ -203,6 +203,19 @@ export default function Dashboard() {
           </Link>
         </motion.div>
       </div>
+
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.6, delay: 0.6 }}
+        className="mt-8 text-center"
+      >
+        <Link href="/privacy-policy">
+          <span className="text-xs text-muted-foreground hover:text-foreground transition-colors cursor-pointer" data-testid="link-privacy-policy">
+            Privacy Policy
+          </span>
+        </Link>
+      </motion.div>
     </div>
   );
 }
