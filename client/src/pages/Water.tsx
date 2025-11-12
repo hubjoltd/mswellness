@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Switch } from "@/components/ui/switch";
 import { localStorageService } from "@/lib/localStorage";
+import { notificationService } from "@/lib/notifications";
 import { motion, AnimatePresence } from "framer-motion";
 import { useToast } from "@/hooks/use-toast";
 
@@ -28,6 +29,19 @@ export default function Water() {
     } else {
       setGoal(prefs.waterGoal);
     }
+
+    const savedSettings = localStorageService.getWaterSettings();
+    if (savedSettings.enabled) {
+      notificationService.scheduleWaterReminders(
+        savedSettings.intervalMinutes,
+        savedSettings.startTime,
+        savedSettings.endTime
+      );
+    }
+
+    return () => {
+      notificationService.stopWaterReminders();
+    };
   }, []);
 
   const handleLogGlass = () => {
@@ -49,18 +63,37 @@ export default function Water() {
     });
   };
 
-  const handleSaveSettings = () => {
+  const handleSaveSettings = async () => {
     localStorageService.saveWaterSettings(settings);
-    setSettingsOpen(false);
     
-    toast({
-      title: "Settings saved",
-      description: "Your water reminder preferences have been updated",
-    });
-
-    if (settings.enabled && "Notification" in window) {
-      Notification.requestPermission();
+    if (settings.enabled) {
+      const hasPermission = await notificationService.requestPermission();
+      if (hasPermission) {
+        notificationService.scheduleWaterReminders(
+          settings.intervalMinutes,
+          settings.startTime,
+          settings.endTime
+        );
+        toast({
+          title: "Settings saved",
+          description: "Water reminders are now active",
+        });
+      } else {
+        toast({
+          title: "Permission required",
+          description: "Please enable notifications in your browser settings",
+          variant: "destructive",
+        });
+      }
+    } else {
+      notificationService.stopWaterReminders();
+      toast({
+        title: "Settings saved",
+        description: "Water reminders have been disabled",
+      });
     }
+
+    setSettingsOpen(false);
   };
 
   const progress = Math.min((glasses / goal) * 100, 100);
