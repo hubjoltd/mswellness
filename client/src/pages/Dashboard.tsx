@@ -3,6 +3,7 @@ import { Activity, Droplet, Heart, Timer, TrendingUp, Flame } from "lucide-react
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { localStorageService } from "@/lib/localStorage";
 import { CircularProgress } from "@/components/CircularProgress";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 
@@ -43,9 +44,12 @@ export default function Dashboard() {
         transition={{ duration: 0.5 }}
         className="mb-8"
       >
-        <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-greeting">
-          {greeting}
-        </h1>
+        <div className="flex items-start justify-between gap-4 mb-1">
+          <h1 className="text-3xl font-bold font-display text-foreground" data-testid="text-greeting">
+            {greeting}
+          </h1>
+          <ThemeToggle />
+        </div>
         <p className="text-muted-foreground" data-testid="text-subtitle">Let's make today count</p>
       </motion.div>
 

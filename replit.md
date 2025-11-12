@@ -32,6 +32,7 @@ MS Wellness is a fully offline, privacy-focused wellness application that helps 
 
 ### 1. Dashboard (/)
 - Time-based greeting (morning/afternoon/evening)
+- Light/dark theme toggle button in header
 - Summary cards for all modules with real-time progress
 - Circular progress indicators for steps and water
 - Quick navigation to all features
@@ -106,7 +107,8 @@ client/src/
 ├── components/
 │   ├── ui/                    # shadcn components
 │   ├── BottomNav.tsx          # Animated bottom navigation
-│   └── CircularProgress.tsx   # Reusable progress ring
+│   ├── CircularProgress.tsx   # Reusable progress ring
+│   └── ThemeToggle.tsx        # Light/dark mode toggle
 ├── hooks/
 │   ├── use-theme.tsx          # Dark mode management
 │   ├── use-toast.ts           # Toast notifications
