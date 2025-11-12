@@ -43,10 +43,10 @@ export default function Yoga() {
         transition={{ duration: 0.5 }}
         className="mb-6"
       >
-        <h1 className="text-3xl font-bold font-display text-foreground mb-1">
+        <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-header">
           Yoga Guide
         </h1>
-        <p className="text-muted-foreground">Choose your practice</p>
+        <p className="text-muted-foreground" data-testid="text-subtitle">Choose your practice</p>
       </motion.div>
 
       <div className="max-w-2xl mx-auto w-full">

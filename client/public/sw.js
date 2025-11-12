@@ -1,3 +1,18 @@
+/*
+ * MS Wellness Service Worker
+ * 
+ * NOTIFICATION LIMITATIONS:
+ * - Water reminders currently only work while the app tab is open
+ * - Background notifications require Periodic Background Sync API (experimental)
+ * - Push notifications require a backend server for subscription management
+ * - For true offline background reminders, consider native app approach
+ * 
+ * CURRENT IMPLEMENTATION:
+ * - Caches app resources for offline access
+ * - Enables fast loading and offline functionality
+ * - Water reminders scheduled via setInterval in main app context
+ */
+
 const CACHE_NAME = 'ms-wellness-v1';
 const urlsToCache = [
   '/',

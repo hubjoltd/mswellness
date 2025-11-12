@@ -102,10 +102,10 @@ export default function Steps() {
         transition={{ duration: 0.5 }}
         className="mb-8"
       >
-        <h1 className="text-3xl font-bold font-display text-foreground mb-1">
+        <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-header">
           Step Counter
         </h1>
-        <p className="text-muted-foreground">Track your daily movement</p>
+        <p className="text-muted-foreground" data-testid="text-subtitle">Track your daily movement</p>
       </motion.div>
 
       <div className="flex flex-col items-center max-w-2xl mx-auto w-full">
@@ -181,7 +181,7 @@ export default function Steps() {
             Start Tracking
           </Button>
         ) : (
-          <div className="flex items-center gap-2 text-primary">
+          <div className="flex items-center gap-2 text-primary" data-testid="status-tracking-active">
             <div className="w-2 h-2 bg-primary rounded-full animate-pulse" />
             <span className="text-sm font-medium">Tracking Active</span>
           </div>

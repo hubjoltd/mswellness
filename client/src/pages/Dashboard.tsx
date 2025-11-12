@@ -43,10 +43,10 @@ export default function Dashboard() {
         transition={{ duration: 0.5 }}
         className="mb-8"
       >
-        <h1 className="text-3xl font-bold font-display text-foreground mb-1">
+        <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-greeting">
           {greeting}
         </h1>
-        <p className="text-muted-foreground">Let's make today count</p>
+        <p className="text-muted-foreground" data-testid="text-subtitle">Let's make today count</p>
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto w-full">

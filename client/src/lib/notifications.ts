@@ -52,7 +52,7 @@ export class NotificationService {
 
       if (currentTime >= startTime && currentTime <= endTime) {
         this.showNotification(
-          "💧 Time to Hydrate!",
+          "Time to Hydrate!",
           "Remember to drink a glass of water to stay healthy and energized."
         );
       }

@@ -160,10 +160,10 @@ export default function Meditation() {
         transition={{ duration: 0.5 }}
         className="mb-8"
       >
-        <h1 className="text-3xl font-bold font-display text-foreground mb-1">
+        <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-header">
           Meditation
         </h1>
-        <p className="text-muted-foreground">Find your inner peace</p>
+        <p className="text-muted-foreground" data-testid="text-subtitle">Find your inner peace</p>
       </motion.div>
 
       <div className="flex flex-col items-center max-w-2xl mx-auto w-full">

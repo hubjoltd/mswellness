@@ -224,11 +224,15 @@ Users can customize:
 
 ## Known Limitations
 
-- Step counter requires device motion sensor
-- Audio files need to be added to public/sounds/
-- Notifications require user permission
-- PWA manifest needs to be configured
-- Service worker for offline caching not yet implemented
+- Step counter requires device motion sensor (iOS requires user permission)
+- Audio files are placeholders - actual meditation sounds need real audio files
+- Water reminder notifications only work while app tab is open (no background notifications)
+  - True background notifications would require:
+    - Periodic Background Sync API (experimental/limited browser support)
+    - Push notification server infrastructure
+    - Or native app implementation
+- Notifications require user permission grant
+- Service worker configured for offline caching but periodic background sync not implemented
 
 ## Development Notes
 

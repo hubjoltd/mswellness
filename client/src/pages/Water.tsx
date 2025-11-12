@@ -75,8 +75,8 @@ export default function Water() {
           settings.endTime
         );
         toast({
-          title: "Settings saved",
-          description: "Water reminders are now active",
+          title: "Water reminders enabled",
+          description: "Note: Reminders only work while the app is open. Keep this tab active for notifications.",
         });
       } else {
         toast({
@@ -107,10 +107,10 @@ export default function Water() {
         className="flex items-center justify-between mb-8"
       >
         <div>
-          <h1 className="text-3xl font-bold font-display text-foreground mb-1">
+          <h1 className="text-3xl font-bold font-display text-foreground mb-1" data-testid="text-header">
             Water Tracker
           </h1>
-          <p className="text-muted-foreground">Stay hydrated throughout the day</p>
+          <p className="text-muted-foreground" data-testid="text-subtitle">Stay hydrated throughout the day</p>
         </div>
         <Dialog open={settingsOpen} onOpenChange={setSettingsOpen}>
           <DialogTrigger asChild>
