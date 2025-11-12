@@ -65,7 +65,12 @@ export default function Meditation() {
       }, 1000);
 
       if (selectedSound !== "silence" && audioRef.current) {
-        audioRef.current.play();
+        const playPromise = audioRef.current.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(() => {
+            // Audio playback failed - continue timer silently
+          });
+        }
       }
     }
   };
@@ -140,7 +145,12 @@ export default function Meditation() {
     localStorageService.saveMeditationSettings(settings);
 
     if (isActive && sound !== "silence" && audioRef.current) {
-      audioRef.current.play();
+      const playPromise = audioRef.current.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          // Audio playback failed - continue timer silently
+        });
+      }
     }
   };
 
