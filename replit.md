@@ -1,7 +1,7 @@
-# MS Wellness - Offline Wellness Companion
+# MS Vitality - Offline Wellness Companion
 
 ## Overview
-MS Wellness is a fully offline, privacy-focused wellness application that helps users track their health and wellness goals without requiring internet connectivity or data collection. The app features step counting, water intake reminders, yoga guides, and meditation timers.
+MS Vitality is a fully offline, privacy-focused wellness application that helps users track their health and wellness goals without requiring internet connectivity or data collection. The app features step counting, water intake reminders, yoga guides, and meditation timers.
 
 ## Project Status
 **Current Phase:** Frontend Complete - All components and pages built with exceptional visual polish

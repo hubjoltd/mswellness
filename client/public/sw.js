@@ -1,5 +1,5 @@
 /*
- * MS Wellness Service Worker
+ * MS Vitality Service Worker
  * 
  * NOTIFICATION LIMITATIONS:
  * - Water reminders currently only work while the app tab is open
@@ -13,7 +13,7 @@
  * - Water reminders scheduled via setInterval in main app context
  */
 
-const CACHE_NAME = 'ms-wellness-v1';
+const CACHE_NAME = 'ms-vitality-v1';
 const urlsToCache = [
   '/',
   '/index.html',

@@ -1,6 +1,6 @@
 {
-  "name": "MS Wellness - Offline Wellness Companion",
-  "short_name": "MS Wellness",
+  "name": "MS Vitality - Offline Wellness Companion",
+  "short_name": "MS Vitality",
   "description": "Your offline wellness companion for step tracking, hydration reminders, yoga guides, and meditation",
   "start_url": "/",
   "display": "standalone",

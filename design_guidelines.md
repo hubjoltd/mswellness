@@ -1,4 +1,4 @@
-# MS Wellness App - Design Guidelines
+# MS Vitality App - Design Guidelines
 
 ## Design Approach
 
